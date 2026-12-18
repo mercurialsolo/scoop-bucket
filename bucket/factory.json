@@ -1,5 +1,5 @@
 {
-    "version": "0.3.0",
+    "version": "0.3.1",
     "description": "Command-line client for your factory: submit work, follow tasks, answer questions",
     "homepage": "https://github.com/mercurialsolo/factory-releases",
     "license": {
@@ -8,14 +8,14 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mercurialsolo/factory-releases/releases/download/v0.3.0/factory-0.3.0-x86_64-pc-windows-msvc.zip",
-            "hash": "3994efa82b51a129053aaf597071b19ba7f91443f293d6031b78554addf6f655",
-            "extract_dir": "factory-0.3.0-x86_64-pc-windows-msvc"
+            "url": "https://github.com/mercurialsolo/factory-releases/releases/download/v0.3.1/factory-0.3.1-x86_64-pc-windows-msvc.zip",
+            "hash": "c05c22a0927ee58d13646aa75b42f5464a158886884023901b135d3caf68b5d2",
+            "extract_dir": "factory-0.3.1-x86_64-pc-windows-msvc"
         },
         "arm64": {
-            "url": "https://github.com/mercurialsolo/factory-releases/releases/download/v0.3.0/factory-0.3.0-aarch64-pc-windows-msvc.zip",
-            "hash": "22073a4273a0a60f849ba43a150fab461882ccf711db0a1a573c511ce916c363",
-            "extract_dir": "factory-0.3.0-aarch64-pc-windows-msvc"
+            "url": "https://github.com/mercurialsolo/factory-releases/releases/download/v0.3.1/factory-0.3.1-aarch64-pc-windows-msvc.zip",
+            "hash": "a977b7fcbd10d0ca3f35f76b0f731aac8942c482a3742bb92c1903894a9332ac",
+            "extract_dir": "factory-0.3.1-aarch64-pc-windows-msvc"
         }
     },
     "bin": "factory.exe"
